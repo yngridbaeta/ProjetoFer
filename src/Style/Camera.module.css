@@ -1,0 +1,112 @@
+/* camera.module.css */
+
+/* Estilo do fundo escurecido */
+.modalBackdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7); /* Escurecendo o fundo */
+    z-index: 999; /* Garantir que o modal apareça sobre o conteúdo */
+}
+
+/* Container do Modal */
+.container {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #1e1e1e; /* Fundo escuro do modal */
+    position: relative;
+    z-index: 1000; /* Garantir que o conteúdo do modal esteja acima do fundo */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Título */
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #f5f5f5; /* Cor mais clara para o título */
+    text-align: center;
+}
+
+/* Botão de Fechar (X) no canto superior direito */
+.closeButton {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: transparent;
+    border: none;
+    color: #f5f5f5; /* Cor clara para o ícone de fechar */
+    font-size: 24px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.closeButton:hover {
+    color: #cc0000; /* Cor de destaque para o hover */
+}
+
+/* Estilos para o vídeo e a imagem capturada */
+div {
+    margin-bottom: 20px;
+}
+
+video, img {
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid #444; /* Cor de borda mais escura */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos para os botões */
+button {
+    background-color: #6200ea; /* Cor de fundo roxa */
+    color: white;
+    font-size: 16px;
+    border: none;
+    padding: 12px 24px;
+    margin-top: 10px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+    background-color: #3700b3; /* Tom mais escuro de roxo */
+    transform: scale(1.05);
+}
+
+button:focus {
+    outline: none;
+}
+
+/* Estilo para o canvas (oculto) */
+canvas {
+    display: none;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+    }
+
+    video, img {
+        max-width: 100%;
+    }
+
+    button {
+        width: 100%;
+        padding: 14px;
+    }
+}
